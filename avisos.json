@@ -1,7 +1,7 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-11-28T16:22:50Z",
+ "baixado": "2026-11-28T22:34:55Z",
  "avisos": [
   {
    "area": "ÁREA ALFA",
@@ -53,11 +53,11 @@
   },
   {
    "area": "ÁREA SUL OCEÂNICA",
-   "numero": "820/2026",
+   "numero": "822/2026",
    "inicio": "",
-   "fim": "",
-   "tipo": "AVISO DE MAR MUITO GROSSO/ALTO",
-   "texto": "AVISO NR 820/2026\nAVISO DE MAR MUITO GROSSO/ALTO\nEMITIDO ÀS 271500 UTC NOV 2026\nÁREA OCEÂNICA ENTRE 36S048W, 36S020W, 28S020W E 28S040W A PARTIR DE 260600Z. ONDAS DE SW/SE 4.0/6.5 METROS.\nVÁLIDO ATÉ 291200Z.\nESTE AVISO SUBSTITUI O AVISO NR 818/2026."
+   "fim": "2026-11-29T12:00:00Z",
+   "tipo": "AVISO DE MAR MUITO GROSSO",
+   "texto": "AVISO NR 822/2026\nAVISO DE MAR MUITO GROSSO\nEMITIDO ÀS 1600Z - SÁB - 28/NOV/2026\nÁREA OCEÂNICA ENTRE 36S037W, 33S030W, 30S025W, 25S025W, 27S020W E 36S020W. ONDAS DE W/SW 4.0/5.5 METROS.\nVÁLIDO ATÉ 291200Z.\nESTE AVISO SUBSTITUI O AVISO NR 820/2026."
   }
  ]
 }
