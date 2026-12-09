@@ -1,7 +1,7 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-08T19:45:10Z",
+ "baixado": "2026-12-09T04:42:08Z",
  "avisos": [
   {
    "area": "ÁREA ALFA",
@@ -34,14 +34,6 @@
    "fim": "2026-12-09T12:00:00Z",
    "tipo": "AVISO DE MAR MUITO GROSSO",
    "texto": "AVISO NR 847/2026\nAVISO DE MAR MUITO GROSSO\nEMITIDO ÀS 1500Z - SEG - 07/DEZ/2026\nÁREA OCEÂNICA ENTRE 31S030W, 31S026W, 36S020W E 36S030W A PARTIR DE 081200Z. ONDAS DE NW/W 4.0/5.0 METROS.\nVÁLIDO ATÉ 091200Z."
-  },
-  {
-   "area": "ÁREA SUL OCEÂNICA",
-   "numero": "848/2026",
-   "inicio": "2026-12-08T00:00:00Z",
-   "fim": "2026-12-09T00:00:00Z",
-   "tipo": "AVISO DE MAR MUITO GROSSO",
-   "texto": "AVISO NR 848/2026\nAVISO DE MAR MUITO GROSSO\nEMITIDO ÀS 1500Z - SEG - 07/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S030W, 30S042W E 30S030W A PARTIR DE 080000Z. ONDAS DE NW/W 4.0/5.0 METROS.\nVÁLIDO ATÉ 090000Z."
   },
   {
    "area": "ÁREA SUL OCEÂNICA",
