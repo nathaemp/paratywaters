@@ -1,16 +1,8 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-11T01:56:40Z",
+ "baixado": "2026-12-11T17:58:49Z",
  "avisos": [
-  {
-   "area": "ÁREA ALFA",
-   "numero": "850/2026",
-   "inicio": "2026-12-10T00:00:00Z",
-   "fim": "2026-12-11T12:00:00Z",
-   "tipo": "AVISO DE MAR GROSSO",
-   "texto": "AVISO NR 850/2026\nAVISO DE MAR GROSSO\nEMITIDO ÀS 1300Z - TER - 08/DEZ/2026\nÁREA OCEÂNICA ENTRE 34S052.5W, 29S048W, 31S043W E 36S048W A PARTIR DE 100000Z. ONDAS DE SW/SE 3.0/4.0 METROS.\nVÁLIDO ATÉ 111200Z."
-  },
   {
    "area": "ÁREA SUL OCEÂNICA",
    "numero": "853/2026",
@@ -18,6 +10,22 @@
    "fim": "2026-12-12T00:00:00Z",
    "tipo": "AVISO DE VENTO MUITO FORTE",
    "texto": "AVISO NR 853/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1200Z - QUA - 09/DEZ/2026\nÁREA OCEÂNICA ENTRE 32S042W, 36S048W, 36S030W E 32S030W A PARTIR DE 101200Z. VENTO NNW RONDANDO PARA SW/S FORÇA 8.\nVÁLIDO ATÉ 120000Z."
+  },
+  {
+   "area": "ÁREA SUL OCEÂNICA",
+   "numero": "854/2026",
+   "inicio": "2026-12-12T00:00:00Z",
+   "fim": "2026-12-13T00:00:00Z",
+   "tipo": "AVISO DE VENTO MUITO FORTE",
+   "texto": "AVISO NR 854/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1700Z - SEX - 11/DEZ/2026\nÁREA OCEÂNICA ENTRE 30S035W, 35.9S035W, 36S020W E 30S020W A PARTIR DE 120000Z. VENTO N/NW RONDANDO PARA SW/S, FORÇA 8 COM RAJADAS.\nVÁLIDO ATÉ 130000Z."
+  },
+  {
+   "area": "ÁREA SUL OCEÂNICA",
+   "numero": "855/2026",
+   "inicio": "2026-12-11T18:00:00Z",
+   "fim": "2026-12-13T00:00:00Z",
+   "tipo": "AVISO DE MAR MUITO GROSSO",
+   "texto": "AVISO NR 855/2026\nAVISO DE MAR MUITO GROSSO\nEMITIDO ÀS 1700Z - SEX - 11/DEZ/2026\nÁREA OCEÂNICA ENTRE 35.9S048.1W, 36S030W E 30S042W A PARTIR DE 111800Z. ONDAS DE SW/S 4.0/5.0 METROS.\nVÁLIDO ATÉ 130000Z."
   }
  ]
 }
