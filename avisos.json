@@ -1,7 +1,7 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-10T08:12:38Z",
+ "baixado": "2026-12-11T01:56:40Z",
  "avisos": [
   {
    "area": "ÁREA ALFA",
@@ -10,22 +10,6 @@
    "fim": "2026-12-11T12:00:00Z",
    "tipo": "AVISO DE MAR GROSSO",
    "texto": "AVISO NR 850/2026\nAVISO DE MAR GROSSO\nEMITIDO ÀS 1300Z - TER - 08/DEZ/2026\nÁREA OCEÂNICA ENTRE 34S052.5W, 29S048W, 31S043W E 36S048W A PARTIR DE 100000Z. ONDAS DE SW/SE 3.0/4.0 METROS.\nVÁLIDO ATÉ 111200Z."
-  },
-  {
-   "area": "ÁREA ALFA",
-   "numero": "851/2026",
-   "inicio": "2026-12-09T12:00:00Z",
-   "fim": "2026-12-11T00:00:00Z",
-   "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 851/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1300Z - TER - 08/DEZ/2026\nÁREA COSTEIRA ENTRE CHUÍ/RS E IMBITUBA/SC ATÉ 300MN DA COSTA A PARTIR DE 091200Z. VENTO NE/N FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 110000Z."
-  },
-  {
-   "area": "ÁREA BRAVO",
-   "numero": "852/2026",
-   "inicio": "2026-12-10T00:00:00Z",
-   "fim": "2026-12-11T00:00:00Z",
-   "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 852/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1200Z - QUA - 09/DEZ/2026\nÁREA OCEÂNICA ENTRE 28.5S048.5W, 26.5S045W, 26S038W E 31S043W A PARTIR DE 100000Z. VENTO NE/N FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 110000Z."
   },
   {
    "area": "ÁREA SUL OCEÂNICA",
