@@ -1,31 +1,15 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-14T23:21:07Z",
+ "baixado": "2026-12-15T16:59:21Z",
  "avisos": [
   {
-   "area": "ÁREA ALFA",
-   "numero": "856/2026",
-   "inicio": "2026-12-13T12:00:00Z",
-   "fim": "2026-12-15T00:00:00Z",
+   "area": "ÁREA DELTA",
+   "numero": "860/2026",
+   "inicio": "2026-12-16T00:00:00Z",
+   "fim": "2026-12-17T00:00:00Z",
    "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 856/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1200Z - SÁB - 12/DEZ/2026\nÁREA OCEÂNICA ENTRE 34S053W, 29S048W, 31S043W E 36S048W A PARTIR DE 131200Z. VENTO NE/N FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 150000Z."
-  },
-  {
-   "area": "ÁREA ALFA",
-   "numero": "858/2026",
-   "inicio": "2026-12-14T00:00:00Z",
-   "fim": "2026-12-15T00:00:00Z",
-   "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 858/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1300Z - DOM - 13/DEZ/2026\nÁREA COSTEIRA ENTRE RIO GRANDE/RS E GAROPABA/SC ATÉ 100MN DA COSTA A PARTIR DE 140000Z. VENTO NE/NW FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 150000Z."
-  },
-  {
-   "area": "ÁREA SUL OCEÂNICA",
-   "numero": "857/2026",
-   "inicio": "2026-12-14T12:00:00Z",
-   "fim": "2026-12-15T12:00:00Z",
-   "tipo": "AVISO DE VENTO MUITO FORTE",
-   "texto": "AVISO NR 857/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1300Z - DOM - 13/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S048W, 30S042W E 36S034W A PARTIR DE 141200Z. VENTO NE/NW FORÇA 8 COM RAJADAS FORÇA 9.\nVÁLIDO ATÉ 151200Z."
+   "texto": "AVISO NR 860/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1200Z - TER - 15/DEZ/2026\nÁREA OCEÂNICA ENTRE 17.9S039.1W, 22.8S041W E 24.3S036.4W A PARTIR DE 160000Z. VENTO NE/N FORÇA 7 COM RAJADAS FORÇA 7.\nVÁLIDO ATÉ 170000Z."
   },
   {
    "area": "ÁREA SUL OCEÂNICA",
