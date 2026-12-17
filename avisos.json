@@ -1,6 +1,15 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-17T14:16:33Z",
- "avisos": []
+ "baixado": "2026-12-17T19:15:25Z",
+ "avisos": [
+  {
+   "area": "ÁREA SUL OCEÂNICA",
+   "numero": "859/2026",
+   "inicio": "2026-12-15T12:00:00Z",
+   "fim": "2026-12-17T12:00:00Z",
+   "tipo": "AVISO DE VENTO MUITO FORTE",
+   "texto": "AVISO NR 859/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1300Z - SEG - 14/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S043W, 32S043W, 32S020W E 36S020W A PARTIR DE 151200Z. VENTO NE/NW RONDANDO PARA W/SW FORÇA 8 COM RAJADAS FORÇA 9.\nVÁLIDO ATÉ 171200Z."
+  }
+ ]
 }
