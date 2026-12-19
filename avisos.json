@@ -1,7 +1,7 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-19T08:32:50Z",
+ "baixado": "2026-12-19T14:35:06Z",
  "avisos": [
   {
    "area": "ÁREA ALFA",
@@ -26,6 +26,14 @@
    "fim": "2026-12-22T00:00:00Z",
    "tipo": "AVISO DE VENTO MUITO FORTE",
    "texto": "AVISO NR 862/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1700Z - SEX - 18/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S048W, 30S042W, 30S030W E 36S030W A PARTIR DE 201200Z. VENTO NE/N FORÇA 8.\nVÁLIDO ATÉ 220000Z."
+  },
+  {
+   "area": "ÁREA SUL OCEÂNICA",
+   "numero": "864/2026",
+   "inicio": "2026-12-21T12:00:00Z",
+   "fim": "2026-12-23T06:00:00Z",
+   "tipo": "AVISO DE VENTO MUITO FORTE",
+   "texto": "AVISO NR 864/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1200Z - SÁB - 19/DEZ/2026\nÁREA OCEÂNICA ENTRE 30S030W, 36S030W, 36S020W E 30S020W A PARTIR DE 211200Z. VENTO NE/NW RONDANDO PARA W/SW FORÇA 8 COM RAJADAS FORÇA 9.\nVÁLIDO ATÉ 230600Z."
   }
  ]
 }
