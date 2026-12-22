@@ -1,31 +1,15 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-22T14:32:48Z",
+ "baixado": "2026-12-22T20:30:17Z",
  "avisos": [
   {
    "area": "ÁREA ALFA",
-   "numero": "861/2026",
-   "inicio": "2026-12-20T00:00:00Z",
-   "fim": "2026-12-20T21:00:00Z",
-   "tipo": "AVISO DE MAR GROSSO/MUITO GROSSO",
-   "texto": "AVISO NR 861/2026\nAVISO DE MAR GROSSO/MUITO GROSSO\nEMITIDO ÀS 1700Z - SEX - 18/DEZ/2026\nÁREA OCEÂNICA ENTRE 31.5S050.5W, 32.5S044.5W, 31S043W E 29S048W A PARTIR DE 200000Z. ONDAS DE E/NE 3.0/4.0 METROS.\nVÁLIDO ATÉ 202100Z."
-  },
-  {
-   "area": "ÁREA ALFA",
-   "numero": "863/2026",
-   "inicio": "2026-12-19T18:00:00Z",
-   "fim": "2026-12-20T18:00:00Z",
+   "numero": "865/2026",
+   "inicio": "2026-12-23T12:00:00Z",
+   "fim": "2026-12-24T00:00:00Z",
    "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 863/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1700Z - SEX - 18/DEZ/2026\nÁREA OCEÂNICA ENTRE 31S050.5W, 31.5S043.5W, 29S041W, 27S047W E 29S049W A PARTIR DE 191800Z. VENTO NE FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 201800Z."
-  },
-  {
-   "area": "ÁREA SUL OCEÂNICA",
-   "numero": "862/2026",
-   "inicio": "2026-12-20T12:00:00Z",
-   "fim": "2026-12-22T00:00:00Z",
-   "tipo": "AVISO DE VENTO MUITO FORTE",
-   "texto": "AVISO NR 862/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1700Z - SEX - 18/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S048W, 30S042W, 30S030W E 36S030W A PARTIR DE 201200Z. VENTO NE/N FORÇA 8.\nVÁLIDO ATÉ 220000Z."
+   "texto": "AVISO NR 865/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1400Z - TER - 22/DEZ/2026\nÁREA OCEÂNICA ENTRE 33.9S053W, 31S050W, 33S046W E 35.6S049W A PARTIR DE 231200Z. VENTO NE/NW FORÇA 7.\nVÁLIDO ATÉ 240000Z."
   },
   {
    "area": "ÁREA SUL OCEÂNICA",
