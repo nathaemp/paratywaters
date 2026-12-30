@@ -1,7 +1,7 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-30T11:45:20Z",
+ "baixado": "2026-12-30T19:24:36Z",
  "avisos": [
   {
    "area": "ÁREA ALFA",
@@ -10,14 +10,6 @@
    "fim": "2026-12-31T12:00:00Z",
    "tipo": "AVISO DE VENTO FORTE",
    "texto": "AVISO NR 871/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1300Z - SEG - 28/DEZ/2026\nÁREA COSTEIRA ENTRE RIO GRANDE/RS E LAGUNA/SC ATÉ 300MN DA COSTA A PARTIR DE 301500Z. VENTO NW/SW FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 311200Z."
-  },
-  {
-   "area": "ÁREA ALFA",
-   "numero": "874/2026",
-   "inicio": "2026-12-29T13:00:00Z",
-   "fim": "2026-12-30T15:00:00Z",
-   "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 874/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1400Z - TER - 29/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S048W, 31S043W, 29S049W E 34S053W A PARTIR DE 291300Z. VENTO NE/N FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 301500Z."
   },
   {
    "area": "ÁREA BRAVO",
