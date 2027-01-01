@@ -1,31 +1,6 @@
 {
  "fonte": "Marinha do Brasil · CHM · Serviço Meteorológico Marinho",
  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
- "baixado": "2026-12-31T22:07:25Z",
- "avisos": [
-  {
-   "area": "ÁREA ALFA",
-   "numero": "871/2026",
-   "inicio": "2026-12-30T15:00:00Z",
-   "fim": "2026-12-31T12:00:00Z",
-   "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 871/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1300Z - SEG - 28/DEZ/2026\nÁREA COSTEIRA ENTRE RIO GRANDE/RS E LAGUNA/SC ATÉ 300MN DA COSTA A PARTIR DE 301500Z. VENTO NW/SW FORÇA 7 COM RAJADAS FORÇA 8.\nVÁLIDO ATÉ 311200Z."
-  },
-  {
-   "area": "ÁREA BRAVO",
-   "numero": "873/2026",
-   "inicio": "2026-12-30T12:00:00Z",
-   "fim": "2026-12-31T12:00:00Z",
-   "tipo": "AVISO DE VENTO FORTE",
-   "texto": "AVISO NR 873/2026\nAVISO DE VENTO FORTE\nEMITIDO ÀS 1400Z - TER - 29/DEZ/2026\nÁREA OCEÂNICA ENTRE 28.5S048W, 23S042W, 26S038W E 31S043W A PARTIR DE 301200Z. VENTO NE/N FORÇA 7.\nVÁLIDO ATÉ 311200Z."
-  },
-  {
-   "area": "ÁREA SUL OCEÂNICA",
-   "numero": "872/2026",
-   "inicio": "2026-12-31T00:00:00Z",
-   "fim": "2027-01-01T00:00:00Z",
-   "tipo": "AVISO DE VENTO MUITO FORTE",
-   "texto": "AVISO NR 872/2026\nAVISO DE VENTO MUITO FORTE\nEMITIDO ÀS 1400Z - TER - 29/DEZ/2026\nÁREA OCEÂNICA ENTRE 36S048W, 30S042W, 30S030W E 36S030W A PARTIR DE 310000Z. VENTO NW/SW FORÇA 8.\nVÁLIDO ATÉ 010000Z."
-  }
- ]
+ "baixado": "2027-01-01T03:09:04Z",
+ "avisos": []
 }
